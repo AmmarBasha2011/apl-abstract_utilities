@@ -2,7 +2,7 @@
   "name": "abstract_utilities",
   "package": "abstract_utilities",
   "version": "1.0.0",
-  "title": "مكتبة abstract_utilities — مكتبة abstract_utilities للغة APL للغة APL",
+  "title": "مكتبة abstract_utilities للغة APL",
   "description": "مكتبة abstract_utilities للغة APL. كلمات عربية للغة APL تلف حزمة abstract_utilities.",
   "entry": "abstract_utilities_funcs.py",
   "license": "PSF-2.0",
